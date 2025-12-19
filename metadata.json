@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Finny - Your Financial Well-being Assistant",
+  "description": "A sophisticated financial health application that helps users make intentional spending decisions through AI-powered evaluations, mindfulness interventions, and emotional reflection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
